@@ -1528,3 +1528,11 @@
   issue: "2"
   pages: "263–277"
   doi: 10.1007/s11075-012-9561-2
+
+# Encontrados no OpenAlex em 2026-12-07
+- year: 2026
+  status: to appear
+  authors: Fazzio, N.; Prudente, L. F.; Schuverdt, M. L.
+  title: An active-set method for box-constrained multiobjective optimization
+  journal: Computational Optimization and Applications
+  doi: 10.1007/s10589-026-00858-1
