@@ -161,11 +161,12 @@
   pages: 629–657
   doi: 10.1080/10556788.2026.2640936
 - year: 2026
-  status: to appear
   authors: Peng, J.-W.; Zhang, J.-W.; Ferreira, O. P.; Yao, J.-C.
   title: A spectral conjugate gradient algorithm for vector optimization
   journal: Optimization Methods and Software
-  pages: 1–33
+  volume: "41"
+  issue: "5"
+  pages: 1252–1284
   doi: 10.1080/10556788.2026.2705555
 - year: 2026
   authors: Upadhyay, B. B.; Poddar, S.; Ferreira, O. P.; Zhao, X.; Yao, J.-C.
